@@ -1,6 +1,6 @@
 # kotlinAndroid 用到到框架
-RxJava\n
-RxAndroid\n
+RxJava
+RxAndroid
 Retorfit2
 OkHttp3
 Gson
